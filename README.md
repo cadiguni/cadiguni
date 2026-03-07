@@ -77,17 +77,15 @@ Focus:
 - Advanced Cloud Architecture
 - Python for automation
 - Distributed systems
+- Backend development with C#
+- Python for automation
+- Cloud architecture and distributed systems
 
 
 ## What I’m currently working on  
 - DevOps automation and CI/CD pipelines
 - Cloud environments on Microsoft Azure
 - FinOps and cloud cost monitoring tools
-
-## I’m currently learning  
-- Backend development with C#
-- Python for automation
-- Cloud architecture and distributed systems
 
 ## I’m looking to collaborate on  
 - DevOps tools
